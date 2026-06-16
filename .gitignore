@@ -1,0 +1,42 @@
+# Third-party reference repositories
+02_GitHub專案/
+
+# Secrets and local environment
+.env
+.env.*
+!.env.example
+*.local
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+tmp/
+temp/
+.cache/
+
+# Dependency folders
+node_modules/
+vendor/
+__pycache__/
+.venv/
+venv/
+
+# Generated large media files
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.webm
+*.mp3
+*.wav
+*.flac
+
+# Keep source Markdown outputs in git; generated binaries should be stored separately.
