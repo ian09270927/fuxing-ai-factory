@@ -15,7 +15,7 @@
 
 下一步：
 
-- 檢查 Codex skill 安裝目標 `C:\Users\ian09\.codex\skills\social-post` 是否已存在。
+- 檢查 Codex skill 安裝目標 `$HOME\.codex\skills\social-post` 是否已存在。
 
 ### Step 2：檢查 Codex 安裝目標
 
@@ -23,13 +23,13 @@
 
 結果：
 
-- `C:\Users\ian09\.codex\skills\social-post` 目前不存在。
+- `$HOME\.codex\skills\social-post` 目前不存在。
 - 可以進行全新安裝，不會覆蓋既有 skill。
 - 本步驟沒有安裝、沒有執行、沒有修改 repo 原始內容。
 
 下一步：
 
-- 將 `02_GitHub專案/claude-skill-social-post/social-post` 複製到 `C:\Users\ian09\.codex\skills\social-post`。
+- 將 `02_GitHub專案/claude-skill-social-post/social-post` 複製到 `$HOME\.codex\skills\social-post`。
 
 ### Step 3：安裝 social-post skill
 
@@ -37,7 +37,7 @@
 
 結果：
 
-- 已將 `02_GitHub專案/claude-skill-social-post/social-post` 複製到 `C:\Users\ian09\.codex\skills\social-post`。
+- 已將 `02_GitHub專案/claude-skill-social-post/social-post` 複製到 `$HOME\.codex\skills\social-post`。
 - 已確認安裝後包含 `SKILL.md`、`references/`、`style_profile.example.md`、`content_plan.example.md`。
 - 沒有安裝額外軟體。
 - 沒有使用 API Key。
@@ -54,7 +54,7 @@
 
 結果：
 
-- 已成功讀取 `C:\Users\ian09\.codex\skills\social-post\SKILL.md`。
+- 已成功讀取 `$HOME\.codex\skills\social-post\SKILL.md`。
 - skill 名稱為 `social-post`。
 - 安裝已完成在磁碟上。
 - 目前這個 Codex 工作階段可能尚未載入新 skill。
@@ -73,7 +73,7 @@
 
 結果：
 
-- 已將 `02_GitHub專案/ai-media-generator` 複製到 `C:\Users\ian09\.codex\skills\ai-media-generator`。
+- 已將 `02_GitHub專案/ai-media-generator` 複製到 `$HOME\.codex\skills\ai-media-generator`。
 - 複製後清單顯示包含 `SKILL.md`、`references/`、`templates/`、`automation/`。
 - 沒有安裝額外軟體。
 - 沒有使用 API Key。

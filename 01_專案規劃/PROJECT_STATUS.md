@@ -1,7 +1,7 @@
 # 福星AI工廠 PROJECT STATUS
 
 更新日期：2026-06-16  
-工作區：`C:\Users\ian09\福星AI工廠`
+工作區：`$HOME\福星AI工廠`
 
 這份文件是給下一位 AI 接手用的狀態摘要。請先讀完本檔，再依照「下一步建議」繼續工作。
 
@@ -31,7 +31,7 @@
 
 ### 本機 Codex skills
 
-已在 `C:\Users\ian09\.codex\skills` 看到下列 skills：
+已在 `$HOME\.codex\skills` 看到下列 skills：
 
 - `ai-media-generator`：已安裝，負責 AI 圖片、影片、音樂等生成提示詞與工作流。
 - `social-post`：已安裝，負責社群貼文、FB / IG / Threads / X 文案與語氣學習。
@@ -55,7 +55,7 @@
 
 ### 本機 agents skills
 
-已在 `C:\Users\ian09\.agents\skills` 看到下列 skills：
+已在 `$HOME\.agents\skills` 看到下列 skills：
 
 - `higgsfield-generate`
 - `higgsfield-marketplace-cards`
